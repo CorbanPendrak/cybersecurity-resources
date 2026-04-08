@@ -1,6 +1,10 @@
-#command #terminal 
-[[Linux Commands MOC]]
-- - -
+---
+MOC: "[[Linux Commands MOC]]"
+tags:
+  - command
+  - terminal
+---
+---
 
 Basic description of command...
 

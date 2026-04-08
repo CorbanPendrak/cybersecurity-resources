@@ -1,14 +1,20 @@
 ---
-Par: "[[index]]"
+MOC: "[[index]]"
 ---
 ---
-
-> [!example]- Inbox
-> ```dataview
-> LIST
-> FROM [[]] and !outgoing([[]])
-> ```
 # Content
+- [[Introduction to Linux MOC]]
+- [[The Linux Environment MOC]]
+- [[Linux Server]]
+- [[Linux Navigation MOC]]
+	- [[Interrupts]]
+	- [[Tab Completion]]
+	- [[Parameters]]
+- [[Linux Commands MOC]]
+- [[Linux Architecture and Components MOC]]
+
+
+
 
 ```base
 views:
